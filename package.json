@@ -1,0 +1,21 @@
+{
+  "name": "learningbackend",
+  "version": "1.0.0",
+  "description": "a basice app",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon"
+  },
+  "keywords": [
+    "node"
+  ],
+  "author": "deepak",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
